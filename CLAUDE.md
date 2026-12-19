@@ -6,7 +6,8 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 
 - **Static site** -- no build step, no SSG, just HTML/CSS/JS served from S3
 - **Template base**: Mamba v4.3.0 (BootstrapMade) -- must keep attribution in footer per free license
-- **Deployment**: Push to `main` triggers `.github/workflows/main.yml` which syncs to S3 bucket `grannec.com`
+- **Deployment**: Push to `main` triggers `.github/workflows/main.yml` which syncs to S3 bucket `grannec.com`. The sync is an allowlist (`*.html` + `assets/`, minus `*-old.*`); a new top-level file type must be added there to be published
+- **Tooling**: nix flake + direnv dev shell, prek hooks (`.pre-commit-config.yaml`) run locally and in `.github/workflows/pre-commit.yaml`; agent packs via `apm install` (`apm.yml`)
 - **Design**: Story-driven scroll layout with full-bleed photography integrated into narrative
 
 ## Key Files
@@ -21,6 +22,8 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 | `assets/img/slide/` | Hero and story beat background images |
 | `assets/img/team/` | Profile photo (also used in Beat 1 "Roots") |
 | `.github/workflows/main.yml` | S3 deploy on push to main |
+| `.github/workflows/pre-commit.yaml` | prek lint on push/PR |
+| `flake.nix` / `.envrc` | Dev shell (direnv `use flake`) |
 | `index-old.html` | Archived previous template-based layout |
 | `assets/css/style-old.css` | Archived previous stylesheet |
 | `assets/js/main-old.js` | Archived previous JS |

@@ -1,0 +1,48 @@
+{
+  description = "grannec.com dev shell";
+
+  inputs = {
+    flake-parts.url = "github:hercules-ci/flake-parts";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    treefmt-nix.url = "github:numtide/treefmt-nix";
+  };
+
+  outputs =
+    inputs@{ flake-parts, ... }:
+    flake-parts.lib.mkFlake { inherit inputs; } {
+      imports = [ inputs.treefmt-nix.flakeModule ];
+      systems = [
+        "x86_64-linux"
+        "aarch64-linux"
+        "aarch64-darwin"
+      ];
+      perSystem =
+        { pkgs, ... }:
+        let
+          # Everything prek needs; this is all CI installs.
+          lintTools = with pkgs; [
+            prek
+            yamllint
+            actionlint
+            zizmor
+          ];
+        in
+        {
+          devShells.ci = pkgs.mkShellNoCC { packages = lintTools; };
+
+          devShells.default = pkgs.mkShellNoCC {
+            packages =
+              lintTools
+              ++ (with pkgs; [
+                awscli2
+                aws-sso-cli
+              ]);
+          };
+
+          treefmt = {
+            projectRootFile = "flake.nix";
+            programs.nixfmt.enable = true;
+          };
+        };
+    };
+}

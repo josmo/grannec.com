@@ -1,11 +1,17 @@
-[![Build Status](https://drone.pelo.tech/api/badges/josmo/grannec-web/status.svg)](https://drone.pelo.tech/josmo/grannec-web)
-# Grannec-web
+# grannec.com
 
-## Personal website
+Personal site for Joachim Hill-Grannec. Static HTML/CSS/JS, no build step.
 
-### Tech
-* K8s hosted in AWS using terraform for infrastructure
-* Drone for deployments
-* simple nginx container
-* Lets encrypt for ssl
-* probably more
+## Deploy
+
+Pushing to `main` runs `.github/workflows/main.yml`, which syncs the pages (`*.html`) and `assets/` to the `grannec.com` S3 bucket and invalidates CloudFront. Nothing else in the repo is published.
+
+## Local setup
+
+```sh
+direnv allow                 # nix dev shell: prek, actionlint, zizmor, yamllint, awscli2, aws-sso-cli
+prek install --install-hooks # pre-commit + commit-msg (Conventional Commits) hooks
+apm install                  # agent packs from apm.yml (not in nixpkgs; install apm separately)
+```
+
+CI runs the same hooks with `prek run --all-files`.
