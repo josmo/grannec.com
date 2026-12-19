@@ -69,11 +69,10 @@ Edit `faq.html` directly -- each question is a `.faq-item` div with h3 and p.
 
 ## Vendor Libraries (kept)
 
-- Bootstrap 5 (CSS + JS)
+- Bootstrap 5 (CSS only; the JS bundle is not loaded)
 - Bootstrap Icons
 - Boxicons
 - AOS (animate on scroll)
-- GLightbox (kept in vendor but not actively used after redesign)
 
 ## Conventions
 
