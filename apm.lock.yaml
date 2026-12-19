@@ -1,0 +1,436 @@
+lockfile_version: '4'
+apm_version: 0.42.0
+manifest_targets:
+- claude
+dependencies:
+- repo_url: anthropics/claude-plugins-official
+  name: playwright
+  host: github.com
+  resolved_commit: c9308d8f85c0dd11919e9c9620743e5246980241
+  resolved_ref: c9308d8f85c0dd11919e9c9620743e5246980241
+  version: c9308d8
+  virtual_path: external_plugins/playwright
+  is_virtual: true
+  package_type: marketplace_plugin
+  content_hash: sha256:5b72ed3423a150379d0075b999979c257b690d1de15b46907d340b60d6e1c43a
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  native_plugin:
+    name: playwright
+    root: .agents/plugins/playwright
+    fingerprint: sha256:a8caf76fb59476fa3b5137ddcd5fe0426c794692713b5b45365a876affed8834
+    marketplace:
+      name: apm-p-b4051362
+      path: ./.agents/plugins
+  native_declared:
+  - claude
+- repo_url: anthropics/knowledge-work-plugins
+  name: brand-voice
+  host: github.com
+  resolved_commit: cda82fc853026cda5cfac488ea6d931cf5c89859
+  resolved_ref: cda82fc853026cda5cfac488ea6d931cf5c89859
+  version: 1.1.0
+  virtual_path: partner-built/brand-voice
+  is_virtual: true
+  package_type: marketplace_plugin
+  content_hash: sha256:b0fc254164e39be0180d96cecc21b4fab68b3ad0127d530dd790c35fb036dfd8
+  discovered_via: knowledge-work-plugins
+  marketplace_plugin_name: brand-voice
+  source_url: https://github.com/anthropics/knowledge-work-plugins
+  source_digest: sha256:da354168b8af52dc39530566dc7c90775d747dea8c1b91c7db18000c92b49790
+  carried_licenses:
+  - path: .apm/skills/brand-voice-enforcement/LICENSE
+    source: partner-built/brand-voice/LICENSE
+    hash: sha256:95ac05a64eb46a59e2da6315b4a95ebe58c851536229da4a1cd27c81d98e1142
+  - path: .apm/skills/discover-brand/LICENSE
+    source: partner-built/brand-voice/LICENSE
+    hash: sha256:95ac05a64eb46a59e2da6315b4a95ebe58c851536229da4a1cd27c81d98e1142
+  - path: .apm/skills/guideline-generation/LICENSE
+    source: partner-built/brand-voice/LICENSE
+    hash: sha256:95ac05a64eb46a59e2da6315b4a95ebe58c851536229da4a1cd27c81d98e1142
+  - path: skills/brand-voice-enforcement/LICENSE
+    source: partner-built/brand-voice/LICENSE
+    hash: sha256:95ac05a64eb46a59e2da6315b4a95ebe58c851536229da4a1cd27c81d98e1142
+  - path: skills/discover-brand/LICENSE
+    source: partner-built/brand-voice/LICENSE
+    hash: sha256:95ac05a64eb46a59e2da6315b4a95ebe58c851536229da4a1cd27c81d98e1142
+  - path: skills/guideline-generation/LICENSE
+    source: partner-built/brand-voice/LICENSE
+    hash: sha256:95ac05a64eb46a59e2da6315b4a95ebe58c851536229da4a1cd27c81d98e1142
+  native_plugin:
+    name: brand-voice
+    root: .agents/plugins/brand-voice
+    fingerprint: sha256:8b77357c64269b8ce78307861444b743185c7990fd0e9ff57abd216874c2071e
+    marketplace:
+      name: apm-p-b4051362
+      path: ./.agents/plugins
+  native_declared:
+  - claude
+- repo_url: anthropics/knowledge-work-plugins
+  name: marketing
+  host: github.com
+  resolved_commit: cda82fc853026cda5cfac488ea6d931cf5c89859
+  resolved_ref: cda82fc853026cda5cfac488ea6d931cf5c89859
+  version: 1.2.0
+  virtual_path: marketing
+  is_virtual: true
+  package_type: marketplace_plugin
+  content_hash: sha256:b8b35cc7d8b647c9e690d865537aa00c1774ba3d1d28fa2025bd3d009d41fef6
+  discovered_via: knowledge-work-plugins
+  marketplace_plugin_name: marketing
+  source_url: https://github.com/anthropics/knowledge-work-plugins
+  source_digest: sha256:da354168b8af52dc39530566dc7c90775d747dea8c1b91c7db18000c92b49790
+  carried_licenses:
+  - path: .apm/skills/brand-review/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: .apm/skills/campaign-plan/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: .apm/skills/competitive-brief/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: .apm/skills/content-creation/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: .apm/skills/draft-content/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: .apm/skills/email-sequence/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: .apm/skills/performance-report/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: .apm/skills/seo-audit/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/brand-review/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/campaign-plan/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/competitive-brief/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/content-creation/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/draft-content/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/email-sequence/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/performance-report/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: skills/seo-audit/LICENSE
+    source: marketing/LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  native_plugin:
+    name: marketing
+    root: .agents/plugins/marketing
+    fingerprint: sha256:261199897555556e832571175e8d3dfd8a1f3a24c485d3d9730aa24436d9c143
+    marketplace:
+      name: apm-p-b4051362
+      path: ./.agents/plugins
+  native_declared:
+  - claude
+- repo_url: anthropics/knowledge-work-plugins
+  name: design
+  host: github.com
+  resolved_commit: cda82fc853026cda5cfac488ea6d931cf5c89859
+  resolved_ref: cda82fc853026cda5cfac488ea6d931cf5c89859
+  version: 1.2.0
+  virtual_path: design
+  is_virtual: true
+  package_type: marketplace_plugin
+  content_hash: sha256:03788ef60d237e8ed5a6f21cdf0af36263d75dc8a0d00959596706283ba20adc
+  discovered_via: knowledge-work-plugins
+  marketplace_plugin_name: design
+  source_url: https://github.com/anthropics/knowledge-work-plugins
+  source_digest: sha256:da354168b8af52dc39530566dc7c90775d747dea8c1b91c7db18000c92b49790
+  carried_licenses:
+  - path: .apm/skills/accessibility-review/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: .apm/skills/design-critique/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: .apm/skills/design-handoff/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: .apm/skills/design-system/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: .apm/skills/research-synthesis/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: .apm/skills/user-research/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: .apm/skills/ux-copy/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: skills/accessibility-review/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: skills/design-critique/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: skills/design-handoff/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: skills/design-system/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: skills/research-synthesis/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: skills/user-research/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  - path: skills/ux-copy/LICENSE
+    source: LICENSE
+    hash: sha256:a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26
+  native_plugin:
+    name: design
+    root: .agents/plugins/design
+    fingerprint: sha256:3063c6e4e43e099d93c612dce9debd8bc061cf87ec0f25b2a827bf802bbf1113
+    marketplace:
+      name: apm-p-b4051362
+      path: ./.agents/plugins
+  native_declared:
+  - claude
+- repo_url: searchfit/searchfit-seo
+  name: searchfit-seo
+  host: github.com
+  resolved_commit: 345175fd781567d699c7a7af10f1e9614d2aa3d3
+  resolved_ref: v1.1.4
+  version: 1.1.4
+  package_type: marketplace_plugin
+  content_hash: sha256:c90cb0a66a10d1d9d90673a0cc34c62c656a6fdffa3572eb666575713882e897
+  declared_license: MIT
+  carried_licenses:
+  - path: .apm/skills/ai-visibility/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/broken-links/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/content-brief/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/content-strategy/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/content-translation/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/internal-linking/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/keyword-clustering/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/on-page-seo/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/schema-markup/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/seo-audit/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: .apm/skills/technical-seo/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/ai-visibility/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/broken-links/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/content-brief/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/content-strategy/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/content-translation/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/internal-linking/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/keyword-clustering/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/on-page-seo/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/schema-markup/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/seo-audit/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  - path: skills/technical-seo/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:d448781f9df6190a0b2d74b4a8c9667989bd05d63aa8fa23ced9d4fd7b764763
+  native_plugin:
+    name: searchfit-seo
+    root: .agents/plugins/searchfit-seo
+    fingerprint: sha256:738a2ac50e4149fd4fcb40584edf1b740ca5cdffe1bc28574469161e3679435f
+    marketplace:
+      name: apm-p-b4051362
+      path: ./.agents/plugins
+  native_declared:
+  - claude
+deployments: []
+mcp_servers:
+- ahrefs
+- amplitude
+- amplitude-eu
+- asana
+- atlassian
+- box
+- canva
+- figma
+- gong
+- granola
+- hubspot
+- intercom
+- klaviyo
+- linear
+- notion
+- playwright
+- similarweb
+- slack
+- supermetrics
+mcp_configs:
+  ahrefs:
+    name: ahrefs
+    transport: http
+    registry: false
+    url: https://api.ahrefs.com/mcp/mcp
+  amplitude:
+    name: amplitude
+    transport: http
+    registry: false
+    url: https://mcp.amplitude.com/mcp
+  amplitude-eu:
+    name: amplitude-eu
+    transport: http
+    registry: false
+    url: https://mcp.eu.amplitude.com/mcp
+  asana:
+    name: asana
+    transport: http
+    registry: false
+    url: https://mcp.asana.com/v2/mcp
+  atlassian:
+    name: atlassian
+    transport: http
+    registry: false
+    url: https://mcp.atlassian.com/v1/mcp
+  box:
+    name: box
+    transport: http
+    registry: false
+    url: https://mcp.box.com
+  canva:
+    name: canva
+    transport: http
+    registry: false
+    url: https://mcp.canva.com/mcp
+  figma:
+    name: figma
+    transport: http
+    registry: false
+    url: https://mcp.figma.com/mcp
+  gong:
+    name: gong
+    transport: http
+    registry: false
+    url: https://mcp.gong.io/mcp
+  granola:
+    name: granola
+    transport: http
+    registry: false
+    url: https://mcp.granola.ai/mcp
+  hubspot:
+    name: hubspot
+    transport: http
+    registry: false
+    url: https://mcp.hubspot.com/anthropic
+  intercom:
+    name: intercom
+    transport: http
+    registry: false
+    url: https://mcp.intercom.com/mcp
+  klaviyo:
+    name: klaviyo
+    transport: http
+    registry: false
+    url: https://mcp.klaviyo.com/mcp
+  linear:
+    name: linear
+    transport: http
+    registry: false
+    url: https://mcp.linear.app/mcp
+  notion:
+    name: notion
+    transport: http
+    registry: false
+    url: https://mcp.notion.com/mcp
+  playwright:
+    name: playwright
+    transport: stdio
+    args:
+    - '@playwright/mcp@latest'
+    registry: false
+    command: npx
+  similarweb:
+    name: similarweb
+    transport: http
+    registry: false
+    url: https://mcp.similarweb.com
+  slack:
+    name: slack
+    transport: http
+    registry: false
+    url: https://mcp.slack.com/mcp
+  supermetrics:
+    name: supermetrics
+    transport: http
+    registry: false
+    url: https://mcp.supermetrics.com/mcp
+mcp_target_servers: {}
+mcp_config_provenance:
+  ahrefs: marketing
+  amplitude: marketing
+  amplitude-eu: marketing
+  asana: design
+  atlassian: brand-voice
+  box: brand-voice
+  canva: marketing
+  figma: brand-voice
+  gong: brand-voice
+  granola: brand-voice
+  hubspot: marketing
+  intercom: design
+  klaviyo: marketing
+  linear: design
+  notion: brand-voice
+  playwright: playwright
+  similarweb: marketing
+  slack: marketing
+  supermetrics: marketing
