@@ -12,7 +12,9 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
 
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@8df5847569e6427dd6c4fb1cf565c83acfa8afa7 # v6
@@ -21,7 +23,7 @@ jobs:
           aws-region: us-east-1
 
       - name: Sync to S3
-        run: aws s3 sync . s3://grannec.com --delete --exclude '.git/*' --exclude '.github/*' --exclude '.claude/*' --exclude 'content/*' --exclude 'docs/*'
+        run: aws s3 sync . s3://grannec.com --delete --exclude '.git/*' --exclude '.github/*' --exclude '.claude/*' --exclude 'content/*' --exclude 'docs/*' --exclude '.agents/*' --exclude 'apm.yml' --exclude 'apm.lock.yaml' --exclude 'Dockerfile' --exclude '.gitignore' --exclude 'CLAUDE.md' --exclude '*-old.*'
 
       - name: Invalidate CloudFront cache
         run: aws cloudfront create-invalidation --distribution-id E1TOA1PE0XMGBS --paths '/*'
