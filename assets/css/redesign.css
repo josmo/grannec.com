@@ -521,3 +521,55 @@ img { max-width: 100%; height: auto; }
 @media screen and (max-width: 768px) {
   [data-aos-delay] { transition-delay: 0 !important; }
 }
+
+/*--------------------------------------------------------------
+# Writing
+--------------------------------------------------------------*/
+.writing-section {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.writing-section h2 {
+  font-size: 2rem;
+  margin: 0 0 1.5rem;
+  color: var(--color-text);
+}
+
+.writing-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.writing-list a {
+  display: block;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #e6ebf0;
+  color: var(--color-text);
+}
+
+.writing-list li:first-child a { border-top: 1px solid #e6ebf0; }
+
+.writing-hook {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.writing-topic {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+}
+
+.writing-list a:hover .writing-hook,
+.writing-list a:focus-visible .writing-hook { color: var(--color-primary-dark); }
+
+.writing-cta {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+}
