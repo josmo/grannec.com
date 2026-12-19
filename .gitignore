@@ -11,3 +11,4 @@ apm_modules/
 .agents/
 .claude/settings.json
 .github/copilot/
+.playwright-mcp/
