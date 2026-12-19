@@ -55,18 +55,6 @@
     window.addEventListener('load', toggleBackToTop);
   }
 
-  // --- AOS init ---
-  window.addEventListener('load', () => {
-    if (typeof AOS !== 'undefined') {
-      AOS.init({
-        duration: 800,
-        easing: "ease-in-out",
-        once: true,
-        mirror: false
-      });
-    }
-  });
-
   // --- Scroll with hash on page load ---
   window.addEventListener('load', () => {
     if (window.location.hash) {

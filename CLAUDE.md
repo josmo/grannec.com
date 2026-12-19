@@ -17,7 +17,7 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 | `index.html` | Main story page (hero, 4 narrative beats, proof strip, field notes, connect) |
 | `faq.html` | Recruiter FAQ (separate page) |
 | `assets/css/redesign.css` | All styles, uses CSS custom properties |
-| `assets/js/redesign.js` | Nav scroll, mobile toggle, AOS init |
+| `assets/js/redesign.js` | Nav scroll, mobile toggle, back-to-top |
 | `assets/img/portfolio/` | Photography (1-18.webp), used in story beats and photo breaks |
 | `assets/img/slide/` | Hero and story beat background images |
 | `assets/img/team/` | Profile photo (also used in Beat 1 "Roots") |
@@ -33,15 +33,20 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 All colors are defined as custom properties in `:root` in `redesign.css`:
 
 ```css
---color-primary: #428bca;      /* Main blue */
---color-primary-dark: #1c5c93; /* Darker blue for hover/emphasis */
---color-primary-light: #9eccf4;/* Light blue accents */
---color-text: #1f2d3d;         /* Body text */
---color-text-light: #636e72;   /* Secondary text */
---color-bg: #ffffff;           /* Main background */
---color-bg-alt: #f5f9fc;       /* Alternating section background */
---color-secondary: #5c768d;    /* Nav, footer */
+--color-primary: #3f7f78;      /* Sea-glass: links, labels */
+--color-primary-dark: #2c5f59; /* Hover */
+--color-primary-light: #9cc3bd;/* Footer links */
+--color-text: #0f2a3a;         /* Deep-water ink: body text, headings */
+--color-text-light: #4e6370;   /* Secondary text */
+--color-bg: #f6f8f7;           /* Salt white background */
+--color-bg-alt: #eef2f0;       /* Alternating section background */
+--color-rule: #d9d1c1;         /* Wet sand: rules and borders only */
+--color-secondary: #0f2a3a;    /* Footer */
+--font-heading: 'Newsreader';  /* Serif headings */
+--font-body: 'Inter';          /* Body */
 ```
+
+Design direction "Low tide" (2026-12): light and editorial, photography carries the surf feel, the serif carries authority. Sentence-case labels, no tracked caps, no scroll animations.
 
 To change the color scheme, update these properties -- all styles reference them.
 
@@ -72,7 +77,6 @@ Edit `faq.html` directly -- each question is a `.faq-item` div with h3 and p.
 - Bootstrap 5 (CSS only; the JS bundle is not loaded)
 - Bootstrap Icons
 - Boxicons
-- AOS (animate on scroll)
 
 ## Conventions
 
