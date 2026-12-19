@@ -22,19 +22,19 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://www.grannec.com/faq.html">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <!-- Fonts (self-hosted) -->
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
   <!-- Main CSS -->
-  <link href="assets/css/redesign.css?v=5" rel="stylesheet">
+  <link href="assets/css/redesign.css?v=6" rel="stylesheet">
 
   <!-- FAQ-specific styles -->
   <style>
     .faq-page { max-width: var(--content-width); margin: 0 auto; padding: 8rem 2rem 4rem; }
-    .faq-page h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .faq-page h1 { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 0.5rem; }
     .faq-page .faq-intro { color: var(--color-text-light); margin-bottom: 3rem; font-size: 1.05rem; }
     .faq-item { margin-bottom: 2.5rem; }
     .faq-item h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-text); }
@@ -66,7 +66,7 @@
   </nav>
 
   <main class="faq-page">
-    <h1>Frequently Asked Questions</h1>
+    <h1>Questions people usually ask</h1>
     <p class="faq-intro">Things recruiters and potential collaborators usually want to know.</p>
 
     <div class="faq-item">
@@ -102,7 +102,7 @@
 
   <!-- ======= Footer ======= -->
   <footer class="site-footer">
-    <p>&copy; Joachim Hill-Grannec. All Rights Reserved.</p>
+    <p>&copy; 2026 Joachim Hill-Grannec</p>
     <p style="margin-top: 0.5rem; font-size: 0.75rem;">Template base by <a href="https://bootstrapmade.com/">BootstrapMade</a></p>
   </footer>
 

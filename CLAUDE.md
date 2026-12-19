@@ -6,7 +6,7 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 
 - **Static site** -- no build step, no SSG, just HTML/CSS/JS served from S3
 - **Template base**: Mamba v4.3.0 (BootstrapMade) -- must keep attribution in footer per free license
-- **Deployment**: Push to `main` triggers `.github/workflows/main.yml` which syncs to S3 bucket `grannec.com`. The sync is an allowlist (`*.html`, `favicon.ico` and `assets/`, minus `*-old.*`); a new top-level file type must be added there to be published
+- **Deployment**: Push to `main` triggers `.github/workflows/main.yml` which syncs to S3 bucket `grannec.com`. The sync is an allowlist (`*.html`, `favicon.ico`, `robots.txt`, `sitemap.xml` and `assets/`, minus `*-old.*`); a new top-level file type must be added there to be published
 - **Tooling**: nix flake + direnv dev shell, prek hooks (`.pre-commit-config.yaml`) run locally and in `.github/workflows/pre-commit.yaml`; agent packs via `apm install` (`apm.yml`)
 - **Design**: Story-driven scroll layout with full-bleed photography integrated into narrative
 
@@ -69,14 +69,17 @@ Update the `background-image` URL in the `.story-beat-image` div for that beat i
 Update the `background-image` URL in the `.photo-break` div in `index.html`.
 
 ### Update social links
-Social links appear in two places: Connect section in `index.html` and nav links. Update both.
+Social links appear in the Connect section of `index.html` and in the JSON-LD `sameAs` list in its head. Update both.
+
+### Add a page
+Add it to `sitemap.xml` too.
 
 ### Update FAQ content
 Edit `faq.html` directly -- each question is a `.faq-item` div with h3 and p.
 
-## Vendor Libraries (kept)
+## Dependencies
 
-- Bootstrap 5 (CSS only; the JS bundle is not loaded)
+None at runtime: no CSS framework, icon font or animation library. Fonts (Inter, Newsreader, SIL OFL) are self-hosted Latin subsets in `assets/fonts/`, preloaded from each page.
 
 ## Conventions
 
