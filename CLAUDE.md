@@ -14,7 +14,7 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Main story page (hero, 4 narrative beats, proof strip, writing, connect) |
+| `index.html` | Main story page (hero, 4 narrative beats, proof strip, field notes, connect) |
 | `faq.html` | Recruiter FAQ (separate page) |
 | `assets/css/redesign.css` | All styles, uses CSS custom properties |
 | `assets/js/redesign.js` | Nav scroll, mobile toggle, AOS init |
@@ -48,7 +48,7 @@ To change the color scheme, update these properties -- all styles reference them
 ## Page Structure
 
 ### index.html
-Hero -> Story (4 beats with photo breaks: Scale, Range, Roots, Now) -> Proof Strip (proof by industry) -> Writing (3 LinkedIn posts + Pelotech Kubernetes self-assessment) -> Connect -> Footer
+Hero -> Story (4 beats with photo breaks: Scale, Range, Roots, Now) -> Proof Strip (proof by industry) -> Field notes (3 LinkedIn posts + Pelotech Kubernetes self-assessment) -> Connect -> Footer
 
 ### faq.html
 Nav (scrolled) -> FAQ content -> Footer
