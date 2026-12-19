@@ -4,7 +4,7 @@
  */
 
 :root {
-  --color-primary: #3f7f78;      /* sea-glass: links, labels */
+  --color-primary: #37726c;      /* sea-glass: links, labels (AA on both backgrounds) */
   --color-primary-dark: #2c5f59;
   --color-primary-light: #9cc3bd;
   --color-text: #0f2a3a;         /* deep-water ink */
@@ -428,8 +428,9 @@ img { max-width: 100%; height: auto; }
   text-decoration: none;
 }
 
-.social-link i {
-  font-size: 1.5rem;
+.social-link .icon {
+  width: 1.4rem;
+  height: 1.4rem;
   color: var(--color-primary);
 }
 
@@ -495,7 +496,7 @@ img { max-width: 100%; height: auto; }
   text-decoration: none;
 }
 
-.back-to-top i { font-size: 24px; color: #fff; line-height: 0; }
+.back-to-top .icon { width: 22px; height: 22px; color: #fff; }
 .back-to-top:hover { background: var(--color-primary-dark); color: #fff; }
 .back-to-top.active { visibility: visible; opacity: 1; }
 
@@ -553,3 +554,9 @@ img { max-width: 100%; height: auto; }
 }
 
 .nowrap { white-space: nowrap; }
+
+/* Inline SVG icons */
+.icon { display: inline-block; width: 1.5rem; height: 1.5rem; vertical-align: middle; }
+.mobile-nav-toggle .icon-close,
+.mobile-nav-toggle[aria-expanded="true"] .icon-menu { display: none; }
+.mobile-nav-toggle[aria-expanded="true"] .icon-close { display: inline-block; }

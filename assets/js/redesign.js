@@ -16,10 +16,8 @@
   const navLinks = document.getElementById('nav-links');
   if (toggle && navLinks) {
     toggle.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
-      const icon = toggle.querySelector('i');
-      icon.classList.toggle('bi-list');
-      icon.classList.toggle('bi-x');
+      const open = navLinks.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
     });
   }
 
@@ -37,9 +35,7 @@
         // Close mobile nav if open
         if (navLinks && navLinks.classList.contains('open')) {
           navLinks.classList.remove('open');
-          const icon = toggle.querySelector('i');
-          icon.classList.add('bi-list');
-          icon.classList.remove('bi-x');
+          toggle.setAttribute('aria-expanded', 'false');
         }
       }
     });

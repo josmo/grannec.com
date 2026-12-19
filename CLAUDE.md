@@ -6,7 +6,7 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 
 - **Static site** -- no build step, no SSG, just HTML/CSS/JS served from S3
 - **Template base**: Mamba v4.3.0 (BootstrapMade) -- must keep attribution in footer per free license
-- **Deployment**: Push to `main` triggers `.github/workflows/main.yml` which syncs to S3 bucket `grannec.com`. The sync is an allowlist (`*.html` + `assets/`, minus `*-old.*`); a new top-level file type must be added there to be published
+- **Deployment**: Push to `main` triggers `.github/workflows/main.yml` which syncs to S3 bucket `grannec.com`. The sync is an allowlist (`*.html`, `favicon.ico` and `assets/`, minus `*-old.*`); a new top-level file type must be added there to be published
 - **Tooling**: nix flake + direnv dev shell, prek hooks (`.pre-commit-config.yaml`) run locally and in `.github/workflows/pre-commit.yaml`; agent packs via `apm install` (`apm.yml`)
 - **Design**: Story-driven scroll layout with full-bleed photography integrated into narrative
 
@@ -20,7 +20,9 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 | `assets/js/redesign.js` | Nav scroll, mobile toggle, back-to-top |
 | `assets/img/portfolio/` | Photography (1-18.webp), used in story beats and photo breaks |
 | `assets/img/slide/` | Hero and story beat background images |
-| `assets/img/team/` | Profile photo (also used in Beat 1 "Roots") |
+| `assets/img/team/` | Profile photo (used in the Roots beat and JSON-LD) |
+| `favicon.ico`, `assets/img/favicon-32.png`, `assets/img/apple-touch-icon.png` | JH monogram icons (ink + sea-glass) |
+| `assets/img/og-card.jpg` | 1200x630 link preview card; rename the file when it changes so LinkedIn/Slack refetch |
 | `.github/workflows/main.yml` | S3 deploy on push to main |
 | `.github/workflows/pre-commit.yaml` | prek lint on push/PR |
 | `flake.nix` / `.envrc` | Dev shell (direnv `use flake`) |
@@ -33,7 +35,7 @@ Personal brand / portfolio site for Joachim Hill-Grannec. Static HTML deployed t
 All colors are defined as custom properties in `:root` in `redesign.css`:
 
 ```css
---color-primary: #3f7f78;      /* Sea-glass: links, labels */
+--color-primary: #37726c;      /* Sea-glass: links, labels (AA contrast) */
 --color-primary-dark: #2c5f59; /* Hover */
 --color-primary-light: #9cc3bd;/* Footer links */
 --color-text: #0f2a3a;         /* Deep-water ink: body text, headings */
@@ -75,10 +77,11 @@ Edit `faq.html` directly -- each question is a `.faq-item` div with h3 and p.
 ## Vendor Libraries (kept)
 
 - Bootstrap 5 (CSS only; the JS bundle is not loaded)
-- Bootstrap Icons
-- Boxicons
 
 ## Conventions
+
+- Bump the `?v=` query on `redesign.css` and `redesign.js` links (both pages) whenever those files change, so browsers refetch
+- Icons are inline SVG (class `icon`); there is no icon font. The mobile menu shows `.icon-menu`/`.icon-close` from `aria-expanded`
 
 - Use `rel="noopener noreferrer"` on external links with `target="_blank"`
 - Twitter/X links point to `x.com`
